@@ -1,8 +1,10 @@
 import java.util.ArrayList;
 
-System.out.println("Test!");
+
 
 public class AddressBook {
+
+
     private ArrayList<BuddyInfo> buddies = new ArrayList<>();
 
     public void addBuddy(BuddyInfo buddy) {
@@ -21,6 +23,8 @@ public class AddressBook {
 
         addressBook.addBuddy(buddy);
         System.out.println("Buddy added!");
+
+        System.out.println("Test branch1");
     }
 }
 
