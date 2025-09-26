@@ -1,5 +1,7 @@
 import java.util.ArrayList;
 
+System.out.println("Test!");
+
 public class AddressBook {
     private ArrayList<BuddyInfo> buddies = new ArrayList<>();
 
@@ -31,3 +33,4 @@ class BuddyInfo {
     public String getAddress() { return address; }
     public String getPhoneNumber() { return phoneNumber; }
 }
+
